@@ -1,7 +1,7 @@
 {
-  "UpdatedAt": "2026-11-30T11:18:22",
-  "TotalUniqueIPs": 27498,
-  "TotalCIDRs": 1725,
+  "UpdatedAt": "2026-12-01T18:54:49",
+  "TotalUniqueIPs": 28002,
+  "TotalCIDRs": 1755,
   "TotalDomains": 0,
   "MaxIpScore": 3.0,
   "IpSourceCount": 9,
@@ -28,7 +28,7 @@
     {
       "Name": "Binary Defense",
       "Status": "ok",
-      "Count": 929,
+      "Count": 463,
       "Url": "https://www.binarydefense.com/banlist.txt",
       "Type": "IP"
     },
@@ -55,14 +55,14 @@
     {
       "Name": "IPsum",
       "Status": "ok",
-      "Count": 17104,
+      "Count": 16662,
       "Url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "Type": "IPSUM"
     },
     {
       "Name": "Spamhaus DROP",
       "Status": "ok",
-      "Count": 1725,
+      "Count": 1755,
       "Url": "https://www.spamhaus.org/drop/drop.txt",
       "Type": "CIDR"
     },
