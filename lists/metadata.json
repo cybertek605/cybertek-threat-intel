@@ -1,6 +1,6 @@
 {
-  "UpdatedAt": "2026-12-10T16:35:53",
-  "TotalUniqueIPs": 28468,
+  "UpdatedAt": "2026-12-11T17:51:53",
+  "TotalUniqueIPs": 27534,
   "TotalCIDRs": 1756,
   "TotalDomains": 0,
   "MaxIpScore": 3.0,
@@ -28,7 +28,7 @@
     {
       "Name": "Binary Defense",
       "Status": "ok",
-      "Count": 858,
+      "Count": 553,
       "Url": "https://www.binarydefense.com/banlist.txt",
       "Type": "IP"
     },
@@ -55,7 +55,7 @@
     {
       "Name": "IPsum",
       "Status": "ok",
-      "Count": 18231,
+      "Count": 17390,
       "Url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "Type": "IPSUM"
     },
