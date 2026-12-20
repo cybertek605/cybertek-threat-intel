@@ -1,6 +1,6 @@
 {
-  "UpdatedAt": "2026-12-19T07:37:19",
-  "TotalUniqueIPs": 29729,
+  "UpdatedAt": "2026-12-20T07:48:24",
+  "TotalUniqueIPs": 29316,
   "TotalCIDRs": 1762,
   "TotalDomains": 0,
   "MaxIpScore": 3.0,
@@ -28,7 +28,7 @@
     {
       "Name": "Binary Defense",
       "Status": "ok",
-      "Count": 2252,
+      "Count": 2596,
       "Url": "https://www.binarydefense.com/banlist.txt",
       "Type": "IP"
     },
@@ -44,8 +44,8 @@
     },
     {
       "Name": "Abuse.ch SSLBL",
-      "Status": "skipped_too_few",
-      "Count": 0
+      "Status": "error",
+      "Error": "All 3 download attempts failed for https://sslbl.abuse.ch/blacklist/sslipblacklist.txt"
     },
     {
       "Name": "ThreatFox",
@@ -55,7 +55,7 @@
     {
       "Name": "IPsum",
       "Status": "ok",
-      "Count": 21163,
+      "Count": 19477,
       "Url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "Type": "IPSUM"
     },
